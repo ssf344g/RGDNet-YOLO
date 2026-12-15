@@ -1,0 +1,8 @@
+# hyp-neu.yaml
+lr0: 0.01  # 初始学习率
+lrf: 0.1   # 最终学习率
+weight_decay: 0.00025
+box: 10.0  # 增大box loss权重
+cls: 0.5   # 保持分类权重
+dfl: 1.0   # 增加分布聚焦损失
+fl_gamma: 1.5  # 聚焦困难样本
